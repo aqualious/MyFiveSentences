@@ -1,11 +1,5 @@
-//
-//  MyFiveSentencesApp.swift
-//  MyFiveSentences
-//
-//  Created by Aqualious on 2026/09/06.
-//
-
 import SwiftUI
+import SwiftData
 
 @main
 struct MyFiveSentencesApp: App {
@@ -13,5 +7,6 @@ struct MyFiveSentencesApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: QuestionItem.self)
     }
 }
